@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Custom 3D Signage Showcase</title>
+    <title>Custom 3D Signage Showcase | [Your Company Name]</title>
     
     <!-- 1. Import Three.js and dependencies from CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -21,7 +21,7 @@
             color: #eee;
         }
 
-        /* Container for the 3D scene - fixed to viewport */
+        /* Container for the 3D scene - fixed to viewport (The Animated Background) */
         #three-container {
             position: fixed;
             top: 0;
@@ -36,7 +36,8 @@
             position: relative;
             z-index: 10; /* Ensures content is visible over the 3D scene */
             padding: 150px 5%;
-            min-height: 300vh; /* IMPORTANT: Creates the scrollable area */
+            /* CRITICAL: This height creates the scrollable space needed for ScrollTrigger */
+            min-height: 300vh; 
         }
 
         /* Styling for the text blocks */
@@ -46,8 +47,152 @@
             align-items: center;
             justify-content: center;
             text-align: center;
+            padding: 0 10%;
         }
         .section h1 {
             font-size: 3.5rem;
             margin-bottom: 20px;
-            color: #FF
+            color: #FF6347; /* Accent color */
+        }
+        .section p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+        .section button {
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            background-color: #FF6347;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .section button:hover {
+            background-color: #e0553a;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 3D Container: Fixed in the background -->
+    <div id="three-container"></div>
+
+    <!-- 2D Content Overlay: Scrollable content on top -->
+    <div id="content">
+        
+        <!-- Section 1: Introduction -->
+        <div class="section">
+            <div>
+                <h1>Precision Signage. Real Impact.</h1>
+                <p>We transform your brand vision into stunning, high-quality 3D sign boards. See how our manufacturing process comes to life.</p>
+                <button onclick="window.scrollTo({ top: 400, behavior: 'smooth' })">Explore Our Process ↓</button>
+            </div>
+        </div>
+
+        <!-- Section 2: The Process (Scrolls and Rotates Sign) -->
+        <div class="section">
+            <div>
+                <h1>From Design to Display</h1>
+                <p>Watch our signature sign model rotate, demonstrating the quality and precision of our cuts, etching, and finishing techniques.</p>
+                <button onclick="window.scrollTo({ top: 1800, behavior: 'smooth' })">See Portfolio →</button>
+            </div>
+        </div>
+
+        <!-- Section 3: Portfolio/Contact -->
+        <div class="section" style="height: 50vh;">
+            <div>
+                <h1>Ready to Build Your Vision?</h1>
+                <p>Contact us today for a free quote on commercial, retail, or corporate signage solutions.</p>
+                <button>Request a Free Quote</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- =============================================== -->
+    <!-- JAVASCRIPT LOGIC (THREE.JS & GSAP) -->
+    <!-- =============================================== -->
+    <script>
+        // --- GLOBAL VARIABLES ---
+        let scene, camera, renderer, signMesh;
+        
+        // --- INITIALIZATION FUNCTION ---
+        function initThree() {
+            const container = document.getElementById('three-container');
+            
+            // 1. Scene Setup
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0x111111); // Dark background
+            
+            // 2. Camera Setup
+            camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.set(0, 1.5, 5); // Good starting viewpoint
+            
+            // 3. Renderer Setup
+            renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            container.appendChild(renderer.domElement);
+
+            // 4. Lighting
+            const ambientLight = new THREE.AmbientLight(0x404040, 2); // Soft white light
+            scene.add(ambientLight);
+            const directionalLight = new THREE.DirectionalLight(0xffffff, 1.5);
+            directionalLight.position.set(5, 5, 5); // Direction from top-right
+            scene.add(directionalLight);
+
+            // 5. Sign Model (Placeholder - REPLACE THIS with GLTF Loader)
+            const geometry = new THREE.BoxGeometry(1.5, 0.2, 0.2); // Sign dimensions (1.5m wide, 0.2m deep)
+            const material = new THREE.MeshStandardMaterial({ color: 0xFF6347, metalness: 0.8, roughness: 0.3 });
+            signMesh = new THREE.Mesh(geometry, material);
+            signMesh.position.set(0, 1.2, 0); // Position sign at eye level
+            scene.add(signMesh);
+
+            // 6. Event Listeners
+            window.addEventListener('resize', onWindowResize, false);
+        }
+
+        // --- ANIMATION LOOP ---
+        function animate() {
+            requestAnimationFrame(animate);
+            renderer.render(scene, camera);
+        }
+
+        // --- WINDOW RESIZE HANDLER ---
+        function onWindowResize() {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        }
+
+        // --- GSAP SCROLL TRIGGER SETUP ---
+        function setupScrollAnimation() {
+            // The animation timeline linked to the document scroll
+            gsap.to(signMesh.rotation, { 
+                y: Math.PI * 2, // Full 360 degree rotation
+                x: Math.PI / 4, // Slight tilt
+                ease: "none", 
+                scrollTrigger: {
+                    trigger: "#content", // Start when the content section starts
+                    start: "top top",   // Start from the top of the viewport
+                    end: "bottom bottom", // End when the content section ends
+                    scrub: 1, // Smoothly link rotation to scroll
+                }
+            });
+        }
+
+        // --- START SEQUENCE ---
+        function startApp() {
+            initThree();
+            animate(); // Start the render loop
+            setupScrollAnimation(); // Start the scroll logic
+        }
+
+        // Initialize the application once the window is fully loaded
+        window.onload = startApp;
+
+    </script>
+</body>
+</html>
