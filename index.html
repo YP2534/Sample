@@ -1,103 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>COSMO SIGN — Premium Signage Studio | LED • Neon • Architectural Signs</title>
-<meta name="description" content="Cosmo Sign - Premium signage studio. Architectural sign boards, LED, Neon, Brass letters. Latur. +91 766 685 3036">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--gold:#C9A86A;--gold2:#E8D5A8;--black:#0A0A0A;--char:#111111;--line:rgba(201,168,106,.25);--grey:#9A9A9A;--green:#25D366}
-body{background:var(--black);color:#fff;font-family:'Manrope',sans-serif;overflow-x:hidden}
-h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600}
-.top{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;padding:9px 6%;font-size:12px;letter-spacing:.8px;color:#aaa}
-.top b{color:var(--gold);font-weight:600}
-header{position:sticky;top:0;z-index:100;background:rgba(10,10,10,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 6%;gap:16px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:14px}.logo-mark{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--gold)}.logo b{font-family:'Cormorant Garamond',serif;font-size:28px;letter-spacing:3px;font-weight:700}.logo small{display:block;font-size:9px;letter-spacing:3.5px;color:#888;font-family:'Manrope';margin-top:1px}
-.nav-links{display:flex;gap:28px;font-size:13px;letter-spacing:1px;color:#ccc}.nav-links a{color:#ccc;text-decoration:none}.nav-links a:hover{color:var(--gold)}
-.btn{padding:12px 24px;border-radius:100px;border:0;cursor:pointer;font-weight:700;font-size:13px;letter-spacing:.5px}.btn-gold{background:linear-gradient(135deg,#C9A86A,#E8D5A8);color:#000}.btn-line{border:1px solid var(--gold);background:transparent;color:var(--gold)}
-.hero{padding:70px 6% 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;background:radial-gradient(800px 400px at 85% 10%,rgba(201,168,106,.14),transparent),linear-gradient(180deg,#0A0A0A,#0F0F0F)}
-.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:700}.eyebrow:before{content:"";width:40px;height:1px;background:var(--gold)}
-.hero h1{font-size:72px;line-height:.95;margin:18px 0 18px}.hero h1 em{color:var(--gold);font-style:italic}
-.hero p{color:#aaa;line-height:1.8;font-size:16px;max-width:520px;font-weight:300}
-.hero-cta{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
-.trust{display:flex;gap:0;margin-top:36px;border:1px solid var(--line);border-radius:16px;overflow:hidden}.trust div{flex:1;padding:16px 18px;border-right:1px solid var(--line)}.trust div:last-child{border:0}.trust b{font-size:22px;font-family:'Cormorant Garamond'}.trust small{display:block;color:#888;font-size:11px;letter-spacing:1px;margin-top:3px}
-.hero-visual{position:relative}.hero-visual img{width:100%;height:520px;object-fit:cover;border-radius:24px}.hero-visual:after{content:"";position:absolute;inset:0;border-radius:24px;border:1px solid var(--line)}
-.float-card{position:absolute;bottom:22px;left:22px;right:22px;background:rgba(10,10,10,.85);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;justify-content:space-between;align-items:center}.float-card b{font-size:15px}.float-card span{color:var(--gold);font-weight:800}
-.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;overflow:hidden;white-space:nowrap;color:#888;font-size:13px;letter-spacing:2px}.marquee span{color:var(--gold);margin:0 18px}
-.section{padding:55px 6%}.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}.sec-head h2{font-size:48px;line-height:1}.sec-head p{color:#888;max-width:420px;line-height:1.6;font-size:14px}
-.filter{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}.pill{padding:10px 20px;border-radius:100px;border:1px solid #2A2A2A;background:#111;color:#ccc;cursor:pointer;font-size:13px}.pill.active{background:var(--gold);color:#000;border-color:var(--gold);font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
-.card{background:#111;border:1px solid #1E1E1E;border-radius:20px;overflow:hidden;transition:.3s}.card:hover{border-color:var(--gold);transform:translateY(-5px)}
-.card-img{position:relative;height:220px;overflow:hidden}.card-img img{width:100%;height:100%;object-fit:cover;transition:.5s}.card:hover .card-img img{transform:scale(1.06)}
-.tag{position:absolute;top:14px;left:14px;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);border:1px solid var(--line);color:var(--gold);font-size:10px;letter-spacing:1.5px;padding:6px 11px;border-radius:100px;font-weight:700}
-.card-body{padding:18px}.card-body h3{font-size:22px;line-height:1.2}.card-body p{color:#888;font-size:13px;line-height:1.6;margin:8px 0 12px}
-.price-row{display:flex;justify-content:space-between;align-items:center}.price b{font-size:20px;color:#fff}.price b span{font-size:12px;color:#888;font-weight:400}.price s{color:#555;font-size:13px}
-.add{margin-top:14px;width:100%;padding:12px;background:#fff;color:#000;border:0;border-radius:100px;font-weight:800;cursor:pointer}.add:hover{background:var(--gold)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:24px;overflow:hidden;margin:0 6%}.split-left{padding:40px;background:#111}.split-left h2{font-size:42px;line-height:1.05}.split-left p{color:#888;line-height:1.7;margin:14px 0}.split-right{background:#0A0A0A;padding:40px}.split-right label{font-size:12px;letter-spacing:1px;color:#888}.split-right input,.split-right select{width:100%;padding:13px;margin:8px 0 14px;background:#111;border:1px solid #222;border-radius:12px;color:#fff;outline:none}.split-right input:focus{border-color:var(--gold)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:55px 6%}.step{border-top:1px solid var(--line);padding-top:18px}.step b{font-family:'Cormorant Garamond';font-size:36px;color:var(--gold)}.step h4{margin:8px 0 6px;font-size:16px}.step p{color:#888;font-size:13px;line-height:1.6}
-.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 6% 55px}.portfolio img{width:100%;height:260px;object-fit:cover;border-radius:18px;border:1px solid #1E1E1E}
-.cta{margin:0 6% 55px;background:linear-gradient(135deg,#1A1408,#0A0A0A);border:1px solid var(--line);border-radius:28px;padding:48px;text-align:center}.cta h2{font-size:52px;line-height:1}.cta p{color:#aaa;margin:14px auto;max-width:500px;line-height:1.6}
-footer{border-top:1px solid var(--line);padding:45px 6%;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:30px}footer h4{font-size:13px;letter-spacing:2px;color:var(--gold);margin-bottom:14px}footer a{color:#888;text-decoration:none;display:block;margin:8px 0;font-size:14px}footer p{color:#888;font-size:14px;line-height:1.7}
-.cart{position:fixed;right:-420px;top:0;width:400px;max-width:94vw;height:100%;background:#111;z-index:200;transition:.35s;display:flex;flex-direction:column;border-left:1px solid var(--line)}.cart.open{right:0}.cart-head{padding:18px;display:flex;justify-content:space-between;border-bottom:1px solid var(--line)}.cart-items{flex:1;overflow:auto;padding:16px}.cart-item{display:flex;gap:12px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid #222}.cart-item img{width:64px;height:64px;object-fit:cover;border-radius:10px}.qty{display:flex;gap:8px;align-items:center;margin-top:6px}.qty button{width:24px;height:24px;border-radius:50%;background:#000;border:1px solid #333;color:#fff;cursor:pointer}.cart-foot{padding:18px;border-top:1px solid var(--line)}
-.overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;z-index:150}.overlay.show{display:block}
-.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:300;padding:16px}.modal.show{display:flex}.modal-box{background:#111;width:100%;max-width:500px;border-radius:20px;padding:26px;border:1px solid var(--line)}.modal-box input,.modal-box select,.modal-box textarea{width:100%;padding:12px;margin:8px 0;background:#000;border:1px solid #222;border-radius:11px;color:#fff}
-.wa{position:fixed;bottom:20px;right:20px;background:var(--green);color:#fff;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-@media(max-width:900px){.hero{grid-template-columns:1fr;padding:40px 6%}.hero h1{font-size:48px}.hero-visual img{height:320px}.steps{grid-template-columns:1fr 1fr}.portfolio{grid-template-columns:1fr}.split{grid-template-columns:1fr;margin:0 6%}.cta h2{font-size:36px}footer{grid-template-columns:1fr 1fr}.nav-links{display:none}.cart{width:100%}}
-</style></head><body>
-<div class="top"><span>LATUR • MAHARASHTRA</span><span>📞 <b>+91 766 685 3036</b> &nbsp;|&nbsp; ✉️ cosmosign21@gmail.com</span></div>
-<header><nav><div class="logo"><div class="logo-mark">✦</div><div><b>COSMO SIGN</b><small>ELEVATE YOUR SPACE WITH OUR SIGNS</small></div></div><div class="nav-links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></div><div style="display:flex;gap:10px"><button class="btn btn-line" onclick="openModal('quoteModal')">GET QUOTE</button><button class="btn btn-gold" onclick="toggleCart()">CART (<span id="cartCount">0</span>) →</button></div></nav></header>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom 3D Signage Showcase</title>
+    
+    <!-- 1. Import Three.js and dependencies from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- 2. Import GSAP for Scroll-linking -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
-<section class="hero"><div><div class="eyebrow">PREMIUM SIGNAGE STUDIO — LATUR</div><h1>Signs That Make<br><em>People Stop.</em><br>Brands That Stay.</h1><p>We don't make regular boards. We design architectural signage — LED, Neon, Brass & Acrylic — that makes your shop look expensive, even before customer enters.</p><div class="hero-cta"><button class="btn btn-gold" style="padding:15px 30px" onclick="scrollToShop()">EXPLORE COLLECTION →</button><a href="https://wa.me/917666853036?text=Hi%20Cosmo%20Sign%20Mala%20Premium%20Sign%20Board%20Banvaycha%20Ahe" target="_blank" class="btn btn-line" style="padding:15px 26px;text-decoration:none">WHATSAPP US</a></div><div class="trust"><div><b>500+</b><small>PROJECTS DONE</small></div><div><b>2 Years</b><small>WARRANTY</small></div><div><b>4.9 ★</b><small>CLIENT RATING</small></div></div></div>
-<div class="hero-visual"><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=900&q=80"><div class="float-card"><div><b>Featured Project</b><div style="color:#888;font-size:12px">Luxury LED + Brass Letters • Latur</div></div><span>View →</span></div></div></section>
+    <style>
+        /* Global Reset and Setup */
+        body {
+            margin: 0;
+            overflow-x: hidden; /* Prevents horizontal scroll during animation */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #111;
+            color: #eee;
+        }
 
-<div class="marquee">LED SIGN BOARDS <span>✦</span> NEON SIGNS <span>✦</span> BRASS LETTERS <span>✦</span> ACRYLIC 3D <span>✦</span> ACP CLADDING <span>✦</span> SHOP BRANDING <span>✦</span> HOARDINGS <span>✦</span></div>
+        /* Container for the 3D scene - fixed to viewport */
+        #three-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 1; /* Background layer */
+        }
 
-<section class="section" id="services"><div class="sec-head"><div><div class="eyebrow">01 — COLLECTION</div><h2>Curated<br>Signage.</h2></div><p>Every sign is designed for your brand, not copied. Choose a style — we will design 2-3 premium options free.</p></div>
-<div class="filter"><button class="pill active" onclick="filterCat('all',this)">All</button><button class="pill" onclick="filterCat('led',this)">LED & Glow</button><button class="pill" onclick="filterCat('neon',this)">Neon</button><button class="pill" onclick="filterCat('luxury',this)">Luxury / Brass</button><button class="pill" onclick="filterCat('acrylic',this)">Acrylic 3D</button><button class="pill" onclick="filterCat('branding',this)">Full Branding</button></div>
-<div class="grid" id="productGrid"></div></section>
+        /* Content overlay - sits on top of the 3D scene */
+        #content {
+            position: relative;
+            z-index: 10; /* Ensures content is visible over the 3D scene */
+            padding: 150px 5%;
+            min-height: 300vh; /* IMPORTANT: Creates the scrollable area */
+        }
 
-<div class="split" id="calculator"><div class="split-left"><div class="eyebrow">02 — ESTIMATOR</div><h2>Know Your<br>Investment.</h2><p>No hidden charges. Enter size, get transparent estimate instantly. Final quote after free site visit — design free.</p><div style="margin-top:20px;border:1px solid var(--line);border-radius:14px;padding:16px"><b style="font-size:28px;color:var(--gold)" id="calcResult">₹ 0</b><div style="color:#888;font-size:13px;margin-top:4px" id="calcDetail">Size taka - estimate ithe disel</div></div><p style="font-size:12px;color:#666">* Estimate only. Final price depends on material, height & wiring.</p></div>
-<div class="split-right"><label>BOARD TYPE</label><select id="calcType"><option value="140">LED Sign Board — ₹140 / sq.ft</option><option value="220">Acrylic 3D Letters — ₹220 / sq.ft</option><option value="320">Neon Sign — ₹320 / sq.ft</option><option value="450">Brass / SS Letters — ₹450 / sq.ft</option><option value="280">ACP Cladding + Letters — ₹280 / sq.ft</option></select><label>LENGTH (FT)</label><input id="calcL" type="number" value="10" oninput="calcPrice()"><label>HEIGHT (FT)</label><input id="calcH" type="number" value="3" oninput="calcPrice()"><button class="btn btn-gold" style="width:100%;padding:14px" onclick="calcPrice()">CALCULATE ESTIMATE</button><button class="btn btn-line" style="width:100%;padding:13px;margin-top:10px" onclick="openModal('quoteModal')">GET EXACT QUOTE FREE →</button></div></div>
-
-<div class="steps" id="process"><div class="step"><b>01</b><h4>Consultation</h4><p>WhatsApp / Call kara. Shop cha photo + naav pathva. Free suggestion.</p></div><div class="step"><b>02</b><h4>Design</h4><p>2-3 premium designs free madhe. Colour, font, material tumhi nivda.</p></div><div class="step"><b>03</b><h4>Production</h4><p>Design final zalyavar 3-5 divsat production. Quality check.</p></div><div class="step"><b>04</b><h4>Installation</h4><p>Professional fitting + wiring. 2 Year Warranty. Handover.</p></div></div>
-
-<div class="portfolio" id="work"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=700&q=80"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80"><img src="https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=700&q=80"></div>
-
-<div class="cta" id="contact"><div class="eyebrow" style="justify-content:center;display:flex">READY WHEN YOU ARE</div><h2>Let's Make Your<br><em style="color:var(--gold)">Shop Unmissable.</em></h2><p>Free site visit in Latur. Free design. No advance for design. Call today.</p><div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px"><a href="https://wa.me/917666853036" target="_blank" class="btn btn-gold" style="padding:15px 30px;text-decoration:none">WHATSAPP +91 766 685 3036</a><a href="mailto:cosmosign21@gmail.com" class="btn btn-line" style="padding:15px 28px;text-decoration:none">cosmosign21@gmail.com</a></div></div>
-
-<footer><div><div class="logo"><div class="logo-mark">✦</div><div><b style="font-size:22px">COSMO SIGN</b><small>ELEVATE YOUR SPACE</small></div></div><p style="margin-top:14px">Premium signage studio in Latur. We design signs that elevate your brand.</p></div><div><h4>SERVICES</h4><a href="#" onclick="filterCat('led',null)">LED Sign Boards</a><a href="#" onclick="filterCat('neon',null)">Neon Signs</a><a href="#" onclick="filterCat('luxury',null)">Brass Letters</a><a href="#" onclick="filterCat('branding',null)">Full Shop Branding</a></div><div><h4>STUDIO</h4><a href="#work">Our Work</a><a href="#process">Process</a><a href="#calculator">Price Estimator</a><a href="#">Warranty</a></div><div><h4>CONTACT</h4><p>📞 +91 766 685 3036<br>✉️ cosmosign21@gmail.com<br>🕙 9 AM - 9 PM, All Days<br>Latur, Maharashtra</p></div></footer>
-
-<div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
-<div class="cart" id="cartDrawer"><div class="cart-head"><b>Your Enquiry</b><button onclick="toggleCart(false)" style="border:0;background:none;font-size:20px;cursor:pointer;color:#fff">✕</button></div><div class="cart-items" id="cartItems"></div><div class="cart-foot"><div style="display:flex;justify-content:space-between"><span>Estimated Total</span><b id="total" style="color:var(--gold)">₹0</b></div><button class="btn btn-gold" style="width:100%;padding:14px;margin-top:12px" onclick="checkoutWhatsApp()">SEND ENQUIRY ON WHATSAPP →</button></div></div>
-<div class="modal" id="quoteModal"><div class="modal-box"><h2 style="font-size:32px">Get Free Quote</h2><p style="color:#888;font-size:13px">Design free. No commitment.</p><input id="qName" placeholder="Your Name"><input placeholder="Mobile Number"><input placeholder="Shop / Business Name"><textarea placeholder="Board var kay lihaychay? Size?" rows="3"></textarea><button class="btn btn-gold" style="width:100%;padding:14px" onclick="sendQuote()">SEND ON WHATSAPP →</button><p style="text-align:center;margin-top:10px"><a href="#" onclick="closeModal('quoteModal')" style="color:#888">Close</a></p></div></div>
-<a class="wa" href="https://wa.me/917666853036?text=Hi%20Cosmo%20Sign%20Mala%20Premium%20Sign%20Board%20Banvaycha%20Ahe" target="_blank">💬</a>
-
-<script>
-const products=[
-{id:1,name:"Signature LED Sign Board",cat:"led",price:140,unit:"/ sq.ft",mrp:260,img:"https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=600&q=80",tag:"BESTSELLER",desc:"Architectural LED board. Even glow, waterproof, premium finish."},
-{id:2,name:"Double-Side Glow Sign",cat:"led",price:210,unit:"/ sq.ft",mrp:380,img:"https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=600&q=80",tag:"HIGH VISIBILITY",desc:"Donhi bajune disel. Main road shops sathi."},
-{id:3,name:"Custom Neon Art Sign",cat:"neon",price:320,unit:"/ sq.ft",mrp:580,img:"https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=600&q=80",tag:"TRENDING",desc:"Cafe, Salon, Studio sathi. Any font, any colour."},
-{id:4,name:"Brass / Golden Letters",cat:"luxury",price:450,unit:"/ sq.ft",mrp:750,img:"https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=80",tag:"LUXURY",desc:"Real brass look. Jewellers, Hotels, Clinics sathi."},
-{id:5,name:"SS Mirror Letters",cat:"luxury",price:420,unit:"/ sq.ft",mrp:700,img:"https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=600&q=80",tag:"PREMIUM",desc:"Mirror steel finish. Ultra premium look."},
-{id:6,name:"Acrylic 3D Letters + Backlight",cat:"acrylic",price:260,unit:"/ sq.ft",mrp:460,img:"https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=600&q=80",tag:"POPULAR",desc:"Ratri chamkanare 3D letters. Clean & modern."},
-{id:7,name:"Full Shop Front Branding",cat:"branding",price:280,unit:"/ sq.ft",mrp:480,img:"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80",tag:"COMPLETE",desc:"ACP + Letters + LED + Glass branding. Ekach package."},
-{id:8,name:"Hoarding & Outdoor Structure",cat:"branding",price:180,unit:"/ sq.ft",mrp:320,img:"https://images.unsplash.com/photo-1531058020387-3be344556be6?w=600&q=80",tag:"OUTDOOR",desc:"Motha road-side board. Structure + Printing."},
-{id:9,name:"Clinic / Hospital Board",cat:"led",price:1299,unit:"/ pc",mrp:2499,img:"https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80",tag:"CLEAN",desc:"Doctor, Hospital sathi professional board."},
-{id:10,name:"Cafe Menu Light Board",cat:"branding",price:2499,unit:"/ pc",mrp:4299,img:"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80",tag:"CAFE",desc:"Backlit menu board. Changeable menu."},
-];
-let cart={};let currentCat='all';
-function render(f=''){const g=document.getElementById('productGrid');g.innerHTML='';products.filter(p=>(currentCat==='all'||p.cat===currentCat)&&(f===''||p.name.toLowerCase().includes(f.toLowerCase()))).forEach(p=>{g.innerHTML+=`<div class="card"><div class="card-img"><img src="${p.img}"><span class="tag">${p.tag}</span></div><div class="card-body"><h3>${p.name}</h3><p>${p.desc}</p><div class="price-row"><div class="price"><b>₹${p.price} <span>${p.unit}</span></b> <s>₹${p.mrp}</s></div><span style="color:#4CAF50;font-size:12px;font-weight:700">${Math.round((1-p.price/p.mrp)*100)}% OFF</span></div><button class="add" onclick="addToCart(${p.id})">ADD TO ENQUIRY +</button></div></div>`;});}
-function filterCat(c,el){currentCat=c;document.querySelectorAll('.pill').forEach(x=>x.classList.remove('active'));if(el)el.classList.add('active');render();}
-function addToCart(id){cart[id]=(cart[id]||0)+1;updateCart();toggleCart(true);}
-function changeQty(id,d){cart[id]+=d;if(cart[id]<=0)delete cart[id];updateCart();}
-function updateCart(){let count=0,sub=0;const box=document.getElementById('cartItems');box.innerHTML='';for(let id in cart){let p=products.find(x=>x.id==id);let q=cart[id];count+=q;sub+=p.price*q;box.innerHTML+=`<div class="cart-item"><img src="${p.img}"><div style="flex:1"><b style="font-size:14px">${p.name}</b><div style="color:#888;font-size:13px">₹${p.price} ${p.unit} x ${q}</div><div class="qty"><button onclick="changeQty(${id},-1)">-</button><span>${q}</span><button onclick="changeQty(${id},1)">+</button></div></div></div>`;}if(count===0)box.innerHTML='<p style="text-align:center;color:#888;margin-top:40px">Enquiry empty ahe.</p>';document.getElementById('cartCount').innerText=count;document.getElementById('total').innerText='₹'+sub;}
-function toggleCart(o){let d=document.getElementById('cartDrawer'),ov=document.getElementById('overlay');if(o===false){d.classList.remove('open');ov.classList.remove('show');}else if(o===true){d.classList.add('open');ov.classList.add('show');}else{d.classList.toggle('open');ov.classList.toggle('show');}}
-function openModal(id){document.getElementById(id).classList.add('show');}function closeModal(id){document.getElementById(id).classList.remove('show');}
-function scrollToShop(){document.getElementById('services').scrollIntoView({behavior:'smooth'});}
-function calcPrice(){let t=parseInt(document.getElementById('calcType').value);let l=parseFloat(document.getElementById('calcL').value)||0;let h=parseFloat(document.getElementById('calcH').value)||0;let area=l*h;let total=area*t;document.getElementById('calcResult').innerText='₹ '+total.toLocaleString('en-IN');document.getElementById('calcDetail').innerText=`${l} ft x ${h} ft = ${area} sq.ft • Approx estimate`;}
-function checkoutWhatsApp(){let msg='Hi Cosmo Sign, Mala premium sign board banvaycha ahe:%0A';for(let id in cart){let p=products.find(x=>x.id==id);msg+=`- ${p.name} (₹${p.price} ${p.unit}) x ${cart[id]}%0A`;}msg+=`Mala Free Design + Quote pahije.`;window.open('https://wa.me/917666853036?text='+msg,'_blank');}
-function sendQuote(){let n=document.getElementById('qName').value||'Customer';window.open(`https://wa.me/917666853036?text=Hi Cosmo Sign, Mi ${n} - Mala Free Premium Quote pahije.`,'_blank');closeModal('quoteModal');}
-render();updateCart();calcPrice();
-</script></body></html>
+        /* Styling for the text blocks */
+        .section {
+            height: 80vh; /* Each section takes up significant scroll space */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .section h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #FF
